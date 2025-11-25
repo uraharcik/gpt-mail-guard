@@ -1,0 +1,43 @@
+<svg width="640" height="360" viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#141824"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)" />
+  <rect x="48" y="52" width="544" height="256" rx="16" fill="#111318" stroke="#30363d" stroke-width="2" />
+  <rect x="70" y="75" width="120" height="28" rx="14" fill="#0ea5e9" />
+  <text x="85" y="94" font-family="Inter, Arial, sans-serif" font-size="14" fill="#e2e8f0">Issues Found</text>
+  <rect x="202" y="75" width="90" height="28" rx="14" fill="none" stroke="#3f3f46" stroke-width="1.5" />
+  <text x="222" y="94" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94a3b8">History</text>
+  <text x="70" y="128" font-family="Inter, Arial, sans-serif" font-size="18" fill="#f8fafc" font-weight="600">
+    Sensitive emails detected
+  </text>
+  <rect x="70" y="150" width="500" height="64" rx="12" fill="#181b23" stroke="#272c36" />
+  <text x="90" y="175" font-family="Inter, Arial, sans-serif" font-size="14" fill="#e2e8f0" font-weight="600">
+    ceo@gptmailguard.io
+  </text>
+  <text x="90" y="194" font-family="Inter, Arial, sans-serif" font-size="12" fill="#94a3b8">
+    Replaced with [email-1] • 2 occurrences
+  </text>
+  <rect x="70" y="224" width="500" height="64" rx="12" fill="#181b23" stroke="#272c36" />
+  <text x="90" y="249" font-family="Inter, Arial, sans-serif" font-size="14" fill="#e2e8f0" font-weight="600">
+    hr@contoso.example
+  </text>
+  <text x="90" y="268" font-family="Inter, Arial, sans-serif" font-size="12" fill="#94a3b8">
+    Replaced with [email-2] • 1 occurrence
+  </text>
+  <rect x="440" y="162" width="110" height="36" rx="10" fill="none" stroke="#475569" stroke-width="1.5" />
+  <text x="458" y="185" font-family="Inter, Arial, sans-serif" font-size="13" fill="#f8fafc">
+    Dismiss 24h
+  </text>
+  <rect x="440" y="236" width="110" height="36" rx="10" fill="none" stroke="#475569" stroke-width="1.5" />
+  <text x="459" y="259" font-family="Inter, Arial, sans-serif" font-size="13" fill="#f8fafc">
+    Dismiss 24h
+  </text>
+  <text x="70" y="300" font-family="Inter, Arial, sans-serif" font-size="12" fill="#94a3b8">
+    Prompt preview is anonymised before ChatGPT receives your request.
+  </text>
+</svg>
+
