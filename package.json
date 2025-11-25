@@ -59,7 +59,7 @@
     "globals": "^16.2.0",
     "happy-dom": "^18.0.1",
     "lefthook": "^1.11.14",
-    "oxlint": "^1.2.0",
+    "oxlint": "^1.30.0",
     "postcss": "^8.5.6",
     "prettier": "^3.5.3",
     "prettier-plugin-tailwindcss": "^0.6.13",
